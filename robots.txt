@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jv-2026-q3-06-stretch-senior-d.zeabur.app/sitemap.xml
+Sitemap: https://jv-2026-q3-06-stretch-senior-development-finance.zeabur.app/sitemap.xml
